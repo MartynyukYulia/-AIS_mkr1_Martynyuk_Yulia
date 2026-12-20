@@ -1,0 +1,6 @@
+groq
+sentence-transformers
+pypdf
+numpy
+gradio
+python-dotenv
